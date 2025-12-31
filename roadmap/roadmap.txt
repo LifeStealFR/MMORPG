@@ -1,0 +1,510 @@
+Plan MMORPG
+Theme : Fantasy, Médiéval, Magie, Mythique et mystique
+
+idée 1 : pouvoir escalader
+idée 2 : avoir des niveaux, plus tu montes, plus tu est fort.
+idée 3 : avoir des métiers ( ex : forgeron, marchand, etc…)
+idée 4 : Systeme de magie tres complexe et possibilité de créer ses propres sort
+idée 5 : mettre des économies ( avoir de l’argent et tout en gros xd )
+idée 6 : des zones de pvp.
+idée 7 : mettre des donjons.
+idée 8 : avoir les saisons (printemps, été, automne et hiver)
+idée 9 : avoir des cosmétiques sur le serv ( cape etc ) seulement visible sur le serv dcp.
+idée 10 : des saisons ( ex : Saison 1, 2 etc ) pas des saisons mais des epoques exemple age de fer ou jsp quoi tu vois age de triomphe
+idée 11 : des quêtes pour gagner des niveaux, de l’argent, etc ..
+idée 12 : faire des bug sur le serv volontaire ( pas d’inspi pr le coup )
+idée 13 : pouvoir faire des teams.
+idée 14 : avoir des stats ( cmb d’heure de jeu, cmb de kill, niveau, etc.. )
+idée 15 : avoir des anomalies aléatoires.
+idée 16 : pouvoir tourner une roue pour win des trucs.
+
+
+
+PLAN MMORPG — PROJET SERVEUR MINECRAFT
+
+Thème global :
+Fantasy • Médiéval • Magie • Mythique • Mystique  
+Un monde vivant, vertical, évolutif et narratif.
+
+==================================================
+1. MONDE & EXPLORATION
+==================================================
+
+• Monde totalement ouvert et persistant  
+• Exploration horizontale ET verticale  
+• Hauteur maximale étendue à 4096 blocs via datapacks  
+• Monde divisé en régions avec identité propre  
+
+Escalade et verticalité :
+- Escalade libre sur certaines surfaces
+- Zones conçues pour le parkour naturel
+- Donjons verticaux (chutes, ascensions, tours)
+
+👉 Idée ajoutée :
+- Zones interdites accessibles uniquement par la verticalité
+- Donjons “inversés” (on descend au lieu de monter)
+
+==================================================
+2. PROGRESSION & NIVEAUX
+==================================================
+
+Système de niveaux :
+- Niveau global du joueur
+- Progression lente mais gratifiante
+- Chaque niveau apporte :
+  - Stats
+  - Accès à de nouvelles compétences
+  - Déblocage de zones ou mécaniques
+
+Progression non linéaire :
+- Quêtes
+- Donjons
+- Exploration
+- Événements mondiaux
+
+👉 Idée ajoutée :
+- Paliers majeurs tous les X niveaux avec choix permanents
+- Possibilité de spécialisation irréversible
+
+==================================================
+3. CLASSES & STATS
+==================================================
+
+Stats principales :
+- Force
+- Agilité
+- Intelligence
+- Vitalité
+- Chance
+- Mana / Énergie
+
+Classes de base :
+- Guerrier
+- Mage
+- Rôdeur
+- Assassin
+- Clerc
+
+Évolution :
+- Classes avancées débloquées par choix et actions
+- Possibilité de multi-orientation limitée
+
+👉 Idée ajoutée :
+- Classes secrètes débloquées par le lore ou actions rares
+- Classes corrompues selon décisions du joueur
+
+==================================================
+4. SYSTÈME DE MAGIE AVANCÉ
+==================================================
+
+Magie complexe et profonde :
+- Plusieurs écoles de magie
+- Mana, surcharge, corruption magique
+- Temps d’incantation variable
+
+Création de sorts :
+- Combinaison d’éléments
+- Modification de portée, coût, effet
+- Sorts uniques créés par les joueurs
+
+Risques :
+- Sort raté
+- Effets secondaires
+- Anomalies magiques
+
+👉 Idée ajoutée :
+- Sorts interdits liés aux Époques
+- Grimoires uniques impossibles à copier
+
+==================================================
+5. MÉTIERS & ÉCONOMIE
+==================================================
+
+Métiers principaux :
+- Forgeron
+- Alchimiste
+- Enchanteur
+- Marchand
+- Mineur
+- Chasseur
+- Architecte
+
+Économie réelle :
+- Monnaie principale
+- Ressources rares
+- Inflation contrôlée par le serveur
+
+👉 Idée ajoutée :
+- Métiers légendaires accessibles à très peu de joueurs
+- Dépendance réelle entre métiers
+
+==================================================
+6. DONJONS & BOSS
+==================================================
+
+Donjons :
+- Donjons instanciés et ouverts
+- Donjons scénarisés
+- Donjons verticaux
+- Donjons dynamiques (changements aléatoires)
+
+Boss :
+- Boss de donjon
+- Boss de zone
+- Boss mondiaux
+- Boss d’Époque
+
+👉 Idée ajoutée :
+- Boss adaptatifs selon le nombre de joueurs
+- Boss persistants qui ne disparaissent pas immédiatement
+
+==================================================
+7. PVP & CONFLITS
+==================================================
+
+Zones PvP :
+- Zones sauvages
+- Arènes
+- Champs de bataille
+- Zones de guerre d’Époque
+
+PvP structuré :
+- Guildes
+- Alliances
+- Guerres officielles
+
+👉 Idée ajoutée :
+- PvP avec conséquences (perte de réputation, malédictions)
+- Zones PvP verticales (combat en chute)
+
+==================================================
+8. GUILDES & ÉQUIPES
+==================================================
+
+Système de guildes :
+- Création de guildes
+- Grades internes
+- Bases de guilde
+- Bonus passifs
+
+Teams temporaires :
+- Groupes pour donjons
+- Alliances temporaires
+
+👉 Idée ajoutée :
+- Guildes influençant le monde (routes, villes, lois locales)
+
+==================================================
+9. QUÊTES & NARRATION
+==================================================
+
+Quêtes :
+- Quêtes principales (lore)
+- Quêtes secondaires
+- Quêtes dynamiques
+- Quêtes de guilde
+
+Narration :
+- Monde influencé par les choix joueurs
+- Quêtes avec conséquences visibles
+
+👉 Idée ajoutée :
+- Quêtes impossibles à refaire
+- PNJ pouvant mourir définitivement
+
+==================================================
+10. SAISONS NATURELLES
+==================================================
+
+Saisons :
+- Printemps
+- Été
+- Automne
+- Hiver
+
+Impact :
+- Ressources
+- Monstres
+- Visibilité
+- Difficulté
+
+==================================================
+11. ÉPOQUES DU MONDE
+==================================================
+
+Les Époques transforment le monde entier.
+
+Époques principales :
+- Âge de Fer
+- Âge du Triomphe
+- Âge de la Ruine
+- Âge des Anomalies
+- Âge Céleste
+- Âge Arcanique
+- Âge du Conflit
+- Âge de la Renaissance
+- Âge du Crépuscule
+
+Chaque Époque modifie :
+- Lore
+- Magie
+- PvP
+- Donjons
+- Économie
+
+ÉPOQUES DU MONDE – SYSTÈME NARRATIF GLOBAL
+
+Le monde évolue à travers des Époques.
+Chaque Époque transforme profondément :
+- le lore
+- les règles du jeu
+- la magie
+- les monstres
+- les donjons
+- l’économie
+- les zones accessibles
+
+Une Époque n’est pas un simple reset.
+C’est une transformation du monde.
+
+--------------------------------------------------
+
+ÂGE DE FER  
+(Époque primitive et brutale)
+
+Description :
+Le monde est jeune, instable et dangereux. Les civilisations commencent à peine à émerger.
+
+Caractéristiques :
+- Magie rare et instable
+- Équipement majoritairement physique
+- Métiers essentiels (forgeron, chasseur, marchand)
+- Donjons simples mais très dangereux
+- PvP sauvage, peu régulé
+- Zones verticales limitées
+
+Objectif :
+Survie, fondations du monde, création des premières guildes
+
+--------------------------------------------------
+
+ÂGE DU TRIOMPHE  
+(Apogée des civilisations)
+
+Description :
+Les royaumes atteignent leur apogée. La magie est maîtrisée, les villes prospèrent.
+
+Caractéristiques :
+- Magie plus stable et puissante
+- Grandes cités terrestres et aériennes
+- Sorts avancés débloqués
+- Donjons complexes avec mécaniques
+- Économie florissante
+- Guildes puissantes et structurées
+
+Objectif :
+Expansion, domination, prestige
+
+--------------------------------------------------
+
+ÂGE DE LA RUINE  
+(Chute des empires)
+
+Description :
+Un cataclysme majeur détruit l’équilibre du monde.
+
+Caractéristiques :
+- Catastrophes naturelles
+- Cités détruites ou corrompues
+- Magie instable et dangereuse
+- Apparition de monstres élites corrompus
+- Donjons en ruines instables
+- Économie affaiblie
+
+Objectif :
+Survie, reconstruction, choix moraux
+
+--------------------------------------------------
+
+ÂGE DES ANOMALIES  
+(Monde brisé)
+
+Description :
+La réalité elle-même est altérée.
+
+Caractéristiques :
+- Anomalies aléatoires constantes
+- Zones à gravité instable
+- Bugs volontaires intégrés au gameplay
+- Sorts imprévisibles
+- Donjons fracturés et impossibles
+- Monde affecté par les saisons
+
+Objectif :
+Adaptation, maîtrise du chaos
+
+--------------------------------------------------
+
+ÂGE CÉLESTE  
+(Ascension verticale)
+
+Description :
+Le monde s’élève vers le ciel.
+
+Caractéristiques :
+- Accès complet à la hauteur 4096 blocs
+- Cités célestes et temples suspendus
+- Monstres volants et entités célestes
+- Magie liée au vent, aux astres et au ciel
+- Donjons verticaux (ascension ou chute)
+- Nouveaux métiers liés au ciel
+
+Objectif :
+Exploration verticale, conquête du monde supérieur
+
+--------------------------------------------------
+
+ÂGE ARCANIQUE  
+(Magie absolue)
+
+Description :
+La magie atteint un niveau jamais vu.
+
+Caractéristiques :
+- Création de sorts extrêmement avancée
+- Combinaisons de sorts interdites
+- Corruption magique possible
+- Artefacts anciens réactivés
+- Donjons arcaniques très exigeants
+- Élites magiques dominantes
+
+Objectif :
+Puissance, savoir, sacrifices
+
+--------------------------------------------------
+
+ÂGE DU CONFLIT  
+(Guerre totale)
+
+Description :
+Les royaumes s’affrontent ouvertement.
+
+Caractéristiques :
+- PvP structuré et renforcé
+- Guerres de guildes officielles
+- Territoires conquérables
+- Bonus liés aux zones contrôlées
+- Économie centrée sur l’armement
+- Boss de guerre et événements mondiaux
+
+Objectif :
+Domination, stratégie, alliances
+
+--------------------------------------------------
+
+ÂGE DE LA RENAISSANCE  
+(Renouveau du monde)
+
+Description :
+Le monde commence à se reconstruire après le chaos.
+
+Caractéristiques :
+- Stabilisation globale
+- Reconstruction des cités
+- Équilibrage magie et combat physique
+- Nouveaux biomes régénérés
+- Donjons revisités
+- Lore influencé par les actions passées des joueurs
+
+Objectif :
+Héritage, reconstruction, narration collective
+
+--------------------------------------------------
+
+ÂGE DU CRÉPUSCULE  
+(Fin ou nouveau départ)
+
+Description :
+Le destin du monde se joue.
+
+Caractéristiques :
+- Monde sombre et mystérieux
+- Accès aux secrets ultimes
+- Boss finaux mondiaux
+- Révélations sur l’origine du monde
+- Choix des joueurs impactant l’avenir
+- Transition vers une nouvelle ère possible
+
+Objectif :
+Conclusion, héritage, reset narratif
+
+===================================
+======================================================================
+==================================================
+12. ANOMALIES & BUGS VOLONTAIRES
+==================================================
+
+Anomalies :
+- Gravité inversée
+- Téléportations aléatoires
+- Sorts altérés
+- Zones instables
+
+Bugs volontaires :
+- Glitchs contrôlés
+- Exploits temporaires
+- Effets étranges intégrés au gameplay
+
+==================================================
+13. COSMÉTIQUES
+==================================================
+
+Cosmétiques visibles serveur uniquement :
+- Capes
+- Auras
+- Particules
+- Animations
+
+Aucun avantage PvP.
+
+==================================================
+14. STATISTIQUES & PROFIL JOUEUR
+==================================================
+
+Stats visibles :
+- Heures de jeu
+- Kills
+- Morts
+- Niveau
+- Donjons complétés
+- Époques vécues
+
+==================================================
+15. ÉVÉNEMENTS & RÉCOMPENSES
+==================================================
+
+Événements :
+- Événements mondiaux
+- Invasions
+- Cataclysmes
+- Guerres
+
+Récompenses :
+- Roue de la Fortune
+- Coffres rares
+- Artefacts uniques
+
+==================================================
+VISION GLOBALE
+==================================================
+
+Ce serveur n’est pas :
+- Un simple survival
+- Un mini-jeu
+- Un MMO classique
+
+C’est :
+- Un MMORPG narratif
+- Un monde vivant
+- Une histoire écrite par les joueurs
+
